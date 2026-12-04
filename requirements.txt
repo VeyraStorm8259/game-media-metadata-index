@@ -1,0 +1,2 @@
+# The example uses Python's standard library; pytest is only needed for tests.
+pytest>=8
